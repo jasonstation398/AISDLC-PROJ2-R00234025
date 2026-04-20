@@ -1,0 +1,58 @@
+[
+  {
+    "id": "p-001",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 29.99,
+    "quantity": 50,
+    "description": "Ergonomic optical mouse with USB receiver"
+  },
+  {
+    "id": "p-002",
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 89.99,
+    "quantity": 30,
+    "description": "RGB backlit with Cherry MX switches"
+  },
+  {
+    "id": "p-003",
+    "name": "Stainless Steel Blender",
+    "category": "Kitchen",
+    "price": 49.99,
+    "quantity": 25,
+    "description": "1000W motor with 6 speed settings"
+  },
+  {
+    "id": "p-004",
+    "name": "Cast Iron Skillet",
+    "category": "Kitchen",
+    "price": 34.99,
+    "quantity": 40,
+    "description": "12-inch pre-seasoned cooking surface"
+  },
+  {
+    "id": "p-005",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "price": 24.99,
+    "quantity": 60,
+    "description": "Non-slip 6mm thick exercise mat"
+  },
+  {
+    "id": "p-006",
+    "name": "Resistance Bands Set",
+    "category": "Fitness",
+    "price": 19.99,
+    "quantity": 80,
+    "description": "5 bands with varying resistance levels"
+  },
+  {
+    "name": "Testing",
+    "category": "test",
+    "price": 46.0,
+    "quantity": 3,
+    "description": "asdasdsad",
+    "id": "p-dcbbc385"
+  }
+]
